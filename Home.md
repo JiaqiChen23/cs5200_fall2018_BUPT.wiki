@@ -10,7 +10,6 @@ The boss can manage the team, pay the salary, view and reply advice from fans, b
 As for relationships, a sponsor can provide items for a Fans, which is a user that can buy the item. Furthermore, it can sponsor the team and some players. Then a Fans can propose some advice for the boss. Then follow or like a team and some players. At the same time, users can communicate with each other. The boss can get sponsorship from sponsors, which include the bargain and discussion. At the same time, the boss manages the team and pay the players salary. In the domain objects, the team owns some players, the draft has the information of the players of which year the player was selected by which particular team.
 
 
-
 API Endpoint: stats.nba.com/stats/
 
 This API provides a large amount of data about NBA start at 1947 till now, which is very comprehensive and accurate. Through using this API, we can get three domain objects: player, team, and draft. Also, some of the data in one object related to another object which can be seen as a relationship between them.
