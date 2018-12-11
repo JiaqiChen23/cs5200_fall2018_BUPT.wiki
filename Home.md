@@ -9,7 +9,7 @@ The sponsor can sell items, bid price with the boss and signing players.
 The boss can manage the team, pay the salary, view and reply advice from fans, bargain and discuss the sponsorship. Fans can like, search or follow the team or players, propose advice for the boss, and buy items.
 As for relationships, a sponsor can provide items for a Fans, which is a user that can buy the item. Furthermore, it can sponsor the team and some players. Then a Fans can propose some advice for the boss. Then follow or like a team and some players. At the same time, users can communicate with each other. The boss can get sponsorship from sponsors, which include the bargain and discussion. At the same time, the boss manages the team and pay the players salary. In the domain objects, the team owns some players, the draft has the information of the players of which year the player was selected by which particular team.
 
-![UML](images/WX20181210-115058@2x.png)
+![UML](images/WX20181210-202918@2x.png)
 
 **API Endpoint**: stats.nba.com/stats/
 
