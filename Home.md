@@ -1,5 +1,7 @@
 Welcome to the cs5200_fall2018_BUPT wiki!
 
+Please contact Jiaqi Chen (8573340676, chen.jiaq@husky.neu.edu) or Chao Wang(2023042656, chao0035@gmail.com) if there is any problem with the project, thank you!
+
 **Problem Statement**: In this huge NBA networks, a huge amount of all kinds of information is not that easy to manage and process centralized. All the fans, players, team managers, and the sponsors are filled in all the data that are not processed.
 
 **Proposed Solution**: To solve this problem, we design this database to let Fans can search, like and follow the teams and the players that they are interested in. At the same time, the draft information is also proposed to the users for a reminder. The team manager and the boss can bid and discuss the price with the sponsor, at the same time, Fans can shop for the items that are produced by the sponsor.
