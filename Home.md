@@ -4,7 +4,7 @@ Please contact Jiaqi Chen (8573340676, chen.jiaq@husky.neu.edu) or Chao Wang(202
 
 **Problem Statement**: In this huge NBA networks, a huge amount of all kinds of information is not that easy to manage and process centralized. All the fans, players, bosses, and the sponsors are filled in all the data that are not processed.
 
-**Proposed Solution**: To solve this problem, we design this database to let Fans can search, like and vote the players that they are interested in. At the same time, the draft information is also proposed to the users for a reminder. The boss can bid and discuss the price with the sponsor
+**Proposed Solution**: To solve this problem, we design this database to let Fans can search, like and vote the players that they are interested in. At the same time, the draft information is also proposed to the users for a reminder. The sponsor can interact with the boss by sponsoring his team, also the scout can write a report to the boss about some NBA players.
 
 The four potential domain objects are the players, the teams, the stadiums and the drafts of each year. Then the four potential human users are the fan, boss, scout, and sponsor. 
 
